@@ -1,0 +1,186 @@
+<!-- index.html -->
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Portfolio — Your Name</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- HEADER / NAV -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#">my<span>Portfolio</span></a>
+
+      <nav id="nav" class="nav">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button id="theme-toggle" aria-label="Toggle dark mode">🌙</button>
+        <button id="menu-toggle" class="menu-toggle" aria-label="Open menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <main>
+    <section id="home" class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <h1>Hi, I’m <strong>sumitha</strong></h1>
+          <p class="typing">A <span id="typed">Web Developer</span></p>
+          <p class="lead">I build responsive, accessible websites with delightful UI.</p>
+          <div class="cta-row">
+            <a class="btn" href="#projects">View Projects</a>
+            <a class="btn btn-outline" href="#contact">Contact Me</a>
+          </div>
+        </div>
+        <div class="hero-image">
+          <img src="download (3).jfif" alt="Profile photo">
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="about">
+      <div class="container">
+        <h2>About Me</h2>
+        <div class="about-grid">
+          <!-- Updated with user's image -->
+          <img src="WhatsApp Image 2025-10-23 at 8.56.27 PM (1).jpeg" alt="Profile picture of sumitha" >
+          <div>
+            <p> I am a BCA student with a strong interest in technology and software development. As a beginner, I am currently learning programming languages, web development, and computer applications. I enjoy exploring new concepts, working on small projects, and applying my knowledge to solve problems. My goal is to grow my skills, gain practical experience, and build projects that showcase my learning and creativity. I am motivated, curious, and excited to take on new challenges in the world of IT.</p>
+            <ul>
+              <li><strong>Location:</strong>  warangal</li>
+              <li><strong>Email:</strong> ghalesavita04@gmail.com</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS / SERVICES -->
+    <section id="skills" class="skills">
+      <div class="container">
+        <h2>Skills</h2>
+        <div class="cards">
+          <article class="card">
+            <div class="icon">⚛️</div>
+            <h3>Frontend Fundamentals</h3>
+            <p>HTML-Tags, elements, and attributes,Forms, links, tables, lists, etcSemantic HTML for better SEO and accessibility</p>
+          </article>
+          <article class="card">
+            <div class="icon">🎨</div>
+            <h3>CSS</h3>
+            <p>Colors, fonts, backgrounds, borders Box model, positioning, and layouts Flexbox & Grid Animations and transitions </p>
+          </article>
+          <article class="card">
+            <div class="icon">⚙️</div>
+            <h3>javascript</h3>
+            <p>Variables, data types, and operators Functions, loops, and conditionals DOM manipulation and event handling Basic form validation or simple interactivity</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="projects">
+      <div class="container">
+        <h2>Selected Projects</h2>
+        <div class="project-grid">
+          <article class="project">
+            <img src="download (1).jfif" alt="Project screenshot">
+            <div class="project-body">
+              <h3>Amazon page clone</h3>
+              <p>🛍️ Amazon India Homepage Clone (Static HTML & CSS Project)
+                This project is a static web page clone of the Amazon India homepage, built using only HTML and CSS.
+              It replicates the basic layout and design of Amazon’s homepage, including a navigation bar, search bar, hero banner, and featured product sections. The purpose of this project is to practice front-end web design, focusing on layout structure, alignment, styling, and responsive elements without using JavaScript or backend functionality.
+              </p>
+              <div class="project-links">
+                <a href="index.html">Live</a>
+                <a href="">Code</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project">
+            <img src="download (2).jfif" alt="Project screenshot">
+            <div class="project-body">
+              <h3>portfolio</h3>
+              <p>This portfolio showcases my academic achievements, technical skills, and creative projects. It reflects my journey of learning, growth, and passion for technology. Through a combination of coursework, personal projects, and practical experience, I aim to demonstrate my ability to solve problems, think critically, and continuously improve.</p>
+              <div class="project-links">
+                <a href="#">Live</a>
+                <a href="#">Code</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project">
+            <img src="download.jfif" alt="Project screenshot">
+            <div class="project-body">
+              <h3>landing page</h3>
+              <p>This academic project aims to [state objective]. It involves [briefly describe methodology, tools, or technologies used]. The project demonstrates my understanding of [subject/concepts applied] and my ability to apply theoretical knowledge to practical scenarios. Through this project, I developed skills in [programming, analysis, design, problem-solving, etc.].</p>
+              <div class="project-links">
+                <a href="#">Live</a>
+                <a href="#">Code</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="contact">
+      <div class="container">
+        <h2>Contact</h2>
+        <div class="contact-grid">
+          <form id="contact-form">
+            <label>
+              <span>Name</span>
+              <input type="text" name="name" required>
+            </label>
+            <label>
+              <span>Email</span>
+              <input type="email" name="email" required>
+            </label>
+            <label>
+              <span>Message</span>
+              <textarea name="message" rows="6" required></textarea>
+            </label>
+            <button class="btn" type="submit">Send Message</button>
+          </form>
+
+          <aside class="contact-info">
+            <h3>Get in touch</h3>
+            <p> <a href="ghalesavita04@gmail.com">ghalesavita04@gmail.com</a></p>
+            <p>Or find me on social media:</p>
+            <div class="social-row">
+              <a href="https://www.linkedin.com/in/ghale-sumitha-515b13313" aria-label="LinkedIn">LinkedIn</a>
+              <a href="https://github.com/ghalesavita" aria-label="GitHub">GitHub</a>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> sumitha— Built with ❤️</p>
+      <a class="back-to-top" id="back-to-top" href="#home" aria-label="Back to top">↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
